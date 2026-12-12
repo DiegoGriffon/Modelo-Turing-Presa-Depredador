@@ -36,9 +36,7 @@ $$\frac{\partial v}{\partial t} = D_2 \nabla^2 v + e \frac{a \, u^2}{u_0^2 + u^2
 1. **Parametrización ($D_2 > D_1$):** el depredador se dispersa significativamente más rápido (`0.95`) que la presa (`0.03`), cumpliendo la asimetría difusiva necesaria para la formación de patrones espaciales.
 2. **Discretización espacial y temporal:** grilla bidimensional de $80 \times 80$ celdas con operador laplaciano discreto de 4 vecinos, fronteras reflejantes (Neumann) e integración explícita de Euler ($\Delta t = 0.005$ durante $9000$ pasos).
 3. **Condición inicial:** perturbación aleatoria alrededor del equilibrio interior positivo $(u^* \approx 1.64, v^* \approx 2.06)$.
-4. **Visualización:** cálculo de la **anomalía espacial** para resaltar con contraste independiente los focos de concentración (valores positivos) y zonas de depresión o control (valores negativos) en ambas especies mediante `ggplot2`:
-
-$$A_{i,j} = D_{i,j} - \bar{D}_{\text{parcela}}$$
+4. **Visualización:** cálculo de la **anomalía espacial** para resaltar con contraste independiente los focos de concentración (valores positivos) y zonas de depresión o control (valores negativos) en ambas especies mediante `ggplot2`.
 
 ---
 

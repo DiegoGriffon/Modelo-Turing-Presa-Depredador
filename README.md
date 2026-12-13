@@ -3,6 +3,11 @@
 Simulación en **R** de la emergencia de patrones espaciales autoorganizados (patrones de Turing) en una interacción ecológica **presa–depredador** (fitófago – enemigo natural) sobre un medio espacialmente homogéneo (por ejemplo, un monocultivo), inspirada en la teoría de morfogénesis de Alan Turing (1952) y su aplicación a la agroecología por Vandermeer y Perfecto (2018).
 
 ---
+## Marco teórico y video de referencia
+
+La base teórica detrás de este modelo se expone en el video [**Clase 8. Víctima – Explotador en el espacio (3/3)**](https://www.youtube.com/watch?v=Fa4jNGg0PqI&list=PLRp3Wj6XDSmE&index=16).).
+
+En el video se aborda cómo la dinámica espacial y el movimiento diferencial entre organismos pueden generar patrones en el espacio —partiendo de experimentos clásicos de metacomunidades/parches y llegando a la reinterpretación agroecológica de los sistemas de reacción–difusión de Turing planteada por Vandermeer y Perfecto (donde una presa/fitófago de difusión más lenta interactúa con un depredador/enemigo natural de difusión más rápida, mediado por umbrales de densidad crítica.
 
 ## Fundamento ecológico y matemático
 

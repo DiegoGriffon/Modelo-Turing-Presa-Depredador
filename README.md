@@ -68,10 +68,12 @@ source("simulacion_patrones_turing.R")
 
 * **Anomalía espacial positiva (tonos cálidos / rojo):** celdas cuya densidad supera el promedio de toda la parcela para esa especie (focos o agregaciones locales).
 * **Anomalía cercana a cero (tono neutro):** zonas próximas al promedio espacial del cultivo.
-* **Anomalía negativa (tonos fríos / azul):** celdas por debajo del promedio de la parcela (zonas de menor presencia o contención).
+* **Anomalía negativa (tonos fríos / verde):** celdas por debajo del promedio de la parcela (zonas de menor presencia o contención).
 
 ---
+![Patrones espaciales de Turing en un medio homogéneo](patrones_turing.png)
 
+---
 ## Referencias
 
 * **Turing, A. M. (1952).** The chemical basis of morphogenesis. *Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences*, 237(641), 37–72. https://doi.org/10.1098/rstb.1952.0012

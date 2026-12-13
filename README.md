@@ -1,4 +1,4 @@
-# Patrones espaciales de Turing en agroecosistemas (Presa–Depredador en R)
+# Patrones espaciales de Turing en agroecosistemas (Reacción-Difusión-Presa–Depredador)
 
 Simulación en **R** de la emergencia de patrones espaciales autoorganizados (patrones de Turing) en una interacción ecológica **presa–depredador** (fitófago – enemigo natural) sobre un medio espacialmente homogéneo (por ejemplo, un monocultivo), inspirada en la teoría de morfogénesis de Alan Turing (1952) y su aplicación a la agroecología por Vandermeer y Perfecto (2018).
 

@@ -184,10 +184,10 @@ datos_simulacion <- expand_grid(
 # o parches de concentración (agregaciones locales de fitófagos o zonas donde 
 # el depredador se acumula).
 
-# Valores cercanos a cero (tono neutro): indican densidades próximas al promedio
+# Valores cercanos a cero (tono neutro, p. ej., blanco): indican densidades próximas al promedio
 # espacial de esa población en el cultivo.
 
-# Valores negativos (tonos fríos, p. ej., azul): indican celdas por debajo del 
+# Valores negativos (tonos fríos, p. ej., verde): indican celdas por debajo del 
 # promedio espacial, asociadas a zonas de menor presencia, contención o 
 # depresión local frente al resto de la parcela.
 
